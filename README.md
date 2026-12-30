@@ -14,8 +14,7 @@ Estimating a fair selling price for used cars in India from their specifications
 - Seller type, fuel type and seats add almost nothing once those are known
 - Percentage error is highest for cars under ₹3 lakh
 
-![Actual vs predicted](images/actual_vs_predicted.png)
-![Feature importance](images/feature_importance.png)
+
 
 ## Workflow
 
